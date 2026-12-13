@@ -23,6 +23,11 @@ a scene or reusable group needs its own timeline. Validate both its standalone
 view and the full parent timeline; a connection alone does not guarantee fewer
 visible rows.
 
+## House adaptation — how lugas works
+
+- Studio editability is a means, not the goal: lugas steers by chat, not by dragging in Studio. Keep markup editable where it is free, but never restructure a finished/working composition just for editability unless he asks.
+- Preserve his edits and existing structure; change the smallest thing that does the job, then verify with a still or the final render — not by assuming Studio would show it correctly.
+
 ## Choose schema fields
 
 Each key in the schema is a prop that Studio can read and edit at the call site.
